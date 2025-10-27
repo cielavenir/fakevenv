@@ -1,0 +1,5 @@
+home = /usr/bin
+include-system-site-packages = true
+version = @Python3_VERSION@
+executable = @Python3_EXECUTABLE_REALPATH@
+command = /usr/bin/python3 -m venv @CMAKE_INSTALL_PREFIX@
